@@ -75,26 +75,31 @@
 // Output:
 // 2
 
-const arr = [1, 2, 3, 4, 5];
-const k = 9;
+// const arr = [1, 2, 3, 4, 5];
+// const k = 9;
 
-const countSubArray = (arr, k) => {
-  let count = 0;
+// const countSubArray = (arr, k) => {
+//   let count = 0;
 
-  for (let i = 0; i < arr.lengt; i++) {
-    let sum = 0;
+//   for (let i = 0; i < arr.length; i++) {
+//     let sum = 0;
 
-    for (j = i; j < arr.length; j++) {
-      console.log(j);
-      sum += arr[j];
-      console.log(sum, "sum");
-      if (sum === k) {
-        count++;
-      }
-    }
-  }
-  return count;
-};
+//     for (let j = i; j < arr.length; j++) {
+//       sum += arr[j];
 
-console.log(countSubArray(arr, k));
-console.log("hello");
+//       if (sum === k) {
+//         count++;
+//       }
+//     }
+//   }
+//   return count;
+// };
+
+// console.log(countSubArray(arr, k));
+
+// ----------------------------------------------------------------------------------------------------------------
+
+navigator.geolocation.getCurrentPosition(
+  (position) => console.log(position),
+  (error) => console.error(error),
+);
