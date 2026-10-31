@@ -1075,3 +1075,37 @@
 
 // Output:
 // true
+
+//////////////////////////////////////////////
+
+//------------------------------------------------
+
+// Sort Array
+// let arr = [2,4,3,1,8,6,"a","z","c","y"];
+
+// const customSort =(arr) =>{
+//     let len = arr.length;
+
+//     for(let i=0; i<arr.length; i++){
+//         for(let j=0; j<len-1-i; j++){
+//             let current = arr[j];
+//             let next = arr[j+1];
+//             let shouldSwap = false;
+//             if(typeof current === 'string' && typeof next === 'number'){
+//                 shouldSwap = true;
+//             }else if(typeof current === 'number' && typeof next === 'number'){
+//                 if(current > next) shouldSwap = true
+//             }else if(typeof current === 'string' && typeof next === 'string'){
+//                 if(current > next) shouldSwap = true
+//             }
+//             // swap element if condition is met
+//             if(shouldSwap){
+//                 let temp = arr[j];
+//                 arr[j] = arr[j+1];
+//                 arr[j+1] = temp
+//             }
+//         }
+//     }
+//     return arr
+// }
+// console.log(customSort(arr))
